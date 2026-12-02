@@ -2,6 +2,13 @@
 
 Changes for people who use this source, newest first.
 
+## [0.4.1](https://github.com/mattijsf/andamp-source-subsonic/compare/v0.4.0...v0.4.1) (2026-12-02)
+
+
+### Changed
+
+* the launcher icon is the source's mark with the cog on the player's green plate, without the old ring ([#10](https://github.com/mattijsf/andamp-source-subsonic/issues/10)) ([434dd58](https://github.com/mattijsf/andamp-source-subsonic/commit/434dd58607d4d4c99f43f1a9b6c4184a5a800911))
+
 ## [0.4.0](https://github.com/mattijsf/andamp-source-subsonic/compare/v0.3.0...v0.4.0) (2026-10-21)
 
 
